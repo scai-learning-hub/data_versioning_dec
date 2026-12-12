@@ -20,3 +20,4 @@ venv/
 
 # Dagster temp files
 tmp*/
+.tmp_dagster*/
